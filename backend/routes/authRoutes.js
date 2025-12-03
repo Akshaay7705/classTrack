@@ -54,7 +54,7 @@ router.post("/login", async (req, res) => {
       token: generateToken(user._id),
     });
   } catch (err) {
-    console.error("Login error:", err.message);
+    console.error("Login error:", err);
     return res.status(500).json({ message: "Server error" });
   }
 });
@@ -65,3 +65,5 @@ router.get("/me", protect, async (req, res) => {
 });
 
 module.exports = router;
+
+

@@ -5,3 +5,7 @@
 /phone_detection.py
 /phone_logic.py
 .env
+__pycache__
+
+cv/__pycache__
+
